@@ -1,0 +1,7 @@
+{
+  "name": "StitchFlow Pro",
+  "description": "Comprehensive management system for stitching units focusing on labor tracking, lot stages, and payment settlement.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
